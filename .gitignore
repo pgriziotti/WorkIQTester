@@ -1,0 +1,6 @@
+# Local data: do NOT publish
+workiq_tester.config.json
+workiq_test_report.json
+*.json
+__pycache__/
+*.pyc
